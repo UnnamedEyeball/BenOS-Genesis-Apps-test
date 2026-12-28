@@ -1,4 +1,4 @@
 - [ ] I made this app or have the right to share it.
 - [ ] I allow BenOS to distribute this app in the Store.
 - [ ] I tested the app in BenOS by opening the HTML file in Files.
-- [ ] My app has no tracking, ads, or password collection.
+- [ ] My app has no tracking or password collection.
