@@ -1,0 +1,22 @@
+{
+  // Up to 80 characters. Use your own id and match the folder name.
+  id: 'com.yourname.yourapp',
+  // Unique app name, 2 to 40 characters.
+  name: 'Your App Name',
+  // Your name or team name, 2 to 40 characters.
+  developer: 'Your Name',
+  // A short summary, up to 80 characters.
+  tagline: 'Replace with your app tagline',
+  // Explain what your app does in up to 2,000 characters.
+  description: 'Replace with a description of your app.',
+  // Choose the store category that fits your app.
+  category: 'Utilities',
+  // Your app's accent color in hexadecimal.
+  color: '#0a84ff',
+  // The intended age rating.
+  age: 'All',
+  // Raise this for every edit. Use up to 20 characters.
+  version: '1.0',
+  // Your GitHub login without the @. Keep it for future updates.
+  github_user: 'your-github-username',
+}
