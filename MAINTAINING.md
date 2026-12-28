@@ -18,7 +18,12 @@
 
 The check looks for common problems. It cannot prove an app is safe, so your review is the real gate.
 
-Before you merge, make sure the pull request changes only `community/<their id>/`.
+**Before you merge, open the Files changed tab. Every file must be inside `community/<their id>/`.**
+Never merge a submission that touches anything else, even with a green tick: a pull request
+that edits `.github/` can change the check itself.
+
+GitHub may ask you to **Approve and run** the check for a first-time contributor. Look at
+Files changed first.
 
 **Check submission** is meant for developers' pull requests. It will fail on your own pull
 requests that change other files; that is expected.

@@ -35,7 +35,8 @@ Store app. (The Demo does not run apps, so use an account.)
 4. In your copy, open the `community` folder, choose **Add file → Upload files**, drag your
    folder in and press **Commit changes**.
 5. Press **Contribute → Open pull request**. An automatic check reads your files and tells
-   you what to fix, if anything.
+   you what to fix, if anything. On your first pull request, the check may wait until the
+   maintainer approves it.
 6. The maintainer reviews the app. Once it is merged, it appears in the Store.
    No BenOS update is needed.
 
@@ -70,8 +71,10 @@ The verified badge applies to one app at a time.
 ## Rules
 
 - It must be your own work, or something you have the right to share.
-- No ads, tracking, password collection, crypto mining, or pretending to be another
+- No tracking, password collection, crypto mining, or pretending to be another
   app, person or company.
+- Ads are allowed, but they must not track people. Outside ad scripts do not work,
+  because everything has to be inside your one file.
 - Apps are free.
 - Camera, microphone, location and notifications are asked for by BenOS while your app
   runs, and the person can say no.
